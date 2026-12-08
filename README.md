@@ -81,4 +81,4 @@ The contract runner creates a fresh schema, applies the application's actual mig
 
 The workflow accepts pasted supplier text or CSV and compares stated currencies without conversion. Citations prove exact source spans; they do not authenticate supplier documents or guarantee interpretation. Human corrections retain their reason. Supplier questions and the purchase packet give the buyer reviewed material to use with the supplier.
 
-MIT. See [entry preparation](SUBMISSION.md) for the official Builder.io rules, development disclosure and demonstration requirements.
+MIT. 
